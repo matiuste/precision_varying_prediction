@@ -83,7 +83,7 @@ python ....py ... .../CW/
 ### Citation
 If you find value in this repository, please consider citing the preprint of our paper:
 ```bibtex
-@misc{pizarro2026precisionvaryingpredictionpvprobustifying,
+@misc{pizarro_2026_slt,
       title={{Precision-Varying Prediction (PVP): Robustifying ASR systems against adversarial attacks}}, 
       author={Matías Pizarro and Raghavan Narasimhan and Jonas Killian and Asja Fischer},
       year={2026},
